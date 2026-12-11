@@ -1159,7 +1159,7 @@ function ProjectTitle:onIncreaseItemsPerPage()
         local portrait_mode = Screen:getWidth() <= Screen:getHeight()
         if portrait_mode then
             local portrait_cols = BookInfoManager:getSetting("nb_cols_portrait") or ptutil.grid_defaults.default_cols
-            local portrait_rows = BookInfoManager:getSetting("nb_rows_portrait") or ptutil.list_defaults.default_rows
+            local portrait_rows = BookInfoManager:getSetting("nb_rows_portrait") or ptutil.grid_defaults.default_rows
             if portrait_cols == portrait_rows then
                 fc.nb_cols_portrait = math.min(portrait_cols + 1, ptutil.grid_defaults.max_cols)
                 fc.nb_rows_portrait = math.min(portrait_rows + 1, ptutil.grid_defaults.max_rows)
@@ -1171,7 +1171,7 @@ function ProjectTitle:onIncreaseItemsPerPage()
         end
         if not portrait_mode then
             local landscape_cols = BookInfoManager:getSetting("nb_cols_landscape") or ptutil.grid_defaults.default_cols
-            local landscape_rows = BookInfoManager:getSetting("nb_rows_landscape") or ptutil.list_defaults.default_rows
+            local landscape_rows = BookInfoManager:getSetting("nb_rows_landscape") or ptutil.grid_defaults.default_rows
             if landscape_cols == landscape_rows then
                 fc.nb_cols_landscape = math.min(landscape_cols + 1, ptutil.grid_defaults.max_cols)
                 fc.nb_rows_landscape = math.min(landscape_rows + 1, ptutil.grid_defaults.max_rows)
@@ -1203,7 +1203,7 @@ function ProjectTitle:onDecreaseItemsPerPage()
         local portrait_mode = Screen:getWidth() <= Screen:getHeight()
         if portrait_mode then
             local portrait_cols = BookInfoManager:getSetting("nb_cols_portrait") or ptutil.grid_defaults.default_cols
-            local portrait_rows = BookInfoManager:getSetting("nb_rows_portrait") or ptutil.list_defaults.default_rows
+            local portrait_rows = BookInfoManager:getSetting("nb_rows_portrait") or ptutil.grid_defaults.default_rows
             if portrait_cols == portrait_rows then
                 fc.nb_cols_portrait = math.max(portrait_cols - 1, ptutil.grid_defaults.min_cols)
                 fc.nb_rows_portrait = math.max(portrait_rows - 1, ptutil.grid_defaults.min_rows)
@@ -1215,7 +1215,7 @@ function ProjectTitle:onDecreaseItemsPerPage()
         end
         if not portrait_mode then
             local landscape_cols = BookInfoManager:getSetting("nb_cols_landscape") or ptutil.grid_defaults.default_cols
-            local landscape_rows = BookInfoManager:getSetting("nb_rows_landscape") or ptutil.list_defaults.default_rows
+            local landscape_rows = BookInfoManager:getSetting("nb_rows_landscape") or ptutil.grid_defaults.default_rows
             if landscape_cols == landscape_rows then
                 fc.nb_cols_landscape = math.max(landscape_cols - 1, ptutil.grid_defaults.min_cols)
                 fc.nb_rows_landscape = math.max(landscape_rows - 1, ptutil.grid_defaults.min_rows)

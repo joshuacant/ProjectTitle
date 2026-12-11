@@ -1060,7 +1060,7 @@ function MosaicMenuItem:paintTo(bb, x, y)
         elseif is_pathchooser == false then
             local progresstxt = nil
             if not BookInfoManager:getSetting("hide_file_info") then
-                progresstxt = (" " .. self.mandatory .. " ") or " ??? "
+                progresstxt = (self.mandatory and " " .. self.mandatory .. " ") or " ??? "
             elseif self.status ~= "complete" and self.status ~= "abandoned" and self.percent_finished ~= nil then
                 progresstxt = " " .. math.floor(100 * self.percent_finished) .. "% "
                 if BookInfoManager:getSetting("show_pages_read_as_progress") then

@@ -1124,7 +1124,7 @@ Do you want to prune the cache of removed books?]]
             end
         end
         UIManager:close(info)
-        info = InfoMessage:new { text = T(N_("Found 1 book to index.", "Found %1 books to index."), #files) }
+        info = InfoMessage:new { text = T(N_("Found 1 book to index.", "Found %1 books to index.", #files), #files) }
         if not automatic_mode then UIManager:show(info) end
         UIManager:forceRePaint()
         if not automatic_mode then FFIUtil.sleep(2) end -- Let the user see that
