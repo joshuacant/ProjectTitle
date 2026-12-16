@@ -59,4 +59,4 @@ All code here started life as the Cover Browser plugin, written by @poire-z and 
 
 
 ## Licenses
-The code is licensed under the same terms as KOReader itself, AGPL-3.0. The license information for any additional files (fonts, images, etc) is located in licenses.txt
+The code is licensed under the same terms as KOReader itself, AGPL-3.0. The license information for any additional files (fonts, images, etc) is located in /resources/licenses.txt
